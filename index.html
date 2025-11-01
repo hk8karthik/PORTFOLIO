@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Hemanth Karthikeyan P — Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="brand-title">
+          <h1 id="name">Hemanth Karthikeyan P</h1>
+          <p id="role">A curious Biotechnology graduate exploring tech skills — HTML, CSS, JS, Python &amp; MySQL</p>
+        </div>
+      </div>
+
+      <div class="header-actions">
+        <button id="themeToggle" aria-label="Toggle theme">🌗</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero card">
+      <div class="hero-inner">
+        <div class="profile">
+          <!-- Image preview: place your photo at images/profile.jpg or use the upload control below -->
+          <div class="avatar-wrap">
+            <img id="avatar" src="DP.jfif" alt="Profile photo (replace with your own)" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22400%22><rect width=%22100%25%22 height=%22100%25%22 fill=%22%23e6eef8%22/><text x=%2250%25%22 y=%2250%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 font-family=%22Arial%22 font-size=%2240%22 fill=%22%23082a3a%22>Photo</text></svg>'">
+          </div>
+          <label class="upload-label">
+            <input id="photoInput" type="file" accept="image/*" />
+            <span></span>
+          </label>
+          <p class="muted small"> <code></code> </p>
+        </div>
+
+        <div class="hero-copy">
+          <h2>About me</h2>
+          <p id="bio">I am a B.Tech Biotechnology graduate interested in the tech world and eager to explore and learn new technologies throughout my life.</p>
+
+          <div class="quick-contact">
+            <a href="mailto:hk8karthik@gmail.com">📧 hk8karthik@gmail.com</a>
+            <a href="tel:+918667298418">📱 +91 86672 98418</a>
+            <a href="https://www.linkedin.com/in/hemanth-karthikeyan-p-334415251/" target="_blank" rel="noopener">LinkedIn ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="card projects">
+      <h3>Projects</h3>
+      <div class="project-list">
+        <article class="project">
+          <h4>Calculator</h4>
+          <p class="muted">A small, practical calculator web app.</p>
+          <a href="https://hk8karthik.github.io/calculator/" class="btn" target="_blank" rel="noopener">View project</a>
+        </article>
+
+        <article class="project">
+          <h4>Parkinson's Disease Prediction Tool</h4>
+          <p class="muted">A prediction tool that assists in assessing Parkinson’s-related data inputs.</p>
+          <a href="https://hk8karthik.github.io/parkinson-s-desease-prediction-tool/" class="btn" target="_blank" rel="noopener">View project</a>
+        </article>
+
+        <article class="project">
+          <h4>Alcohol Detection Based Lock System</h4>
+          <p class="muted">A prototype smart lock that uses an MQ3 gas sensor to detect alcohol and automatically lock — designed as a vehicle safety prototype to reduce accidents. Programmed in embedded C.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="card skills-edu">
+      <div class="skills">
+        <h3>Skills</h3>
+        <div class="skill-tags">
+          <span>HTML</span>
+          <span>CSS</span>
+          <span>JavaScript</span>
+          <span>Python</span>
+          <span>MySQL</span>
+          <span>Microbial Culturing</span>
+          <span>Plant Tissue Culture</span>
+        </div>
+      </div>
+
+      <div class="education">
+        <h3>Education</h3>
+        <p class="muted">B.Tech Biotechnology — Sathyabama Institute of Science and Technology, Chennai</p>
+      </div>
+    </section>
+
+    <section class="card contact">
+      <h3>Contact</h3>
+      <p class="muted">I’m open to learning and collaborating. Reach out — I usually respond via email or LinkedIn.</p>
+      <div class="contact-grid">
+        <div><strong>Email</strong><div><a href="mailto:hk8karthik@gmail.com">hk8karthik@gmail.com</a></div></div>
+        <div><strong>Phone</strong><div><a href="tel:+918667298418">+91 86672 98418</a></div></div>
+        <div><strong>LinkedIn</strong><div><a href="https://www.linkedin.com/in/hemanth-karthikeyan-p-334415251/" target="_blank" rel="noopener">View profile</a></div></div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p class="muted">© <span id="year"></span> Hemanth Karthikeyan P</p>
+      </div>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
